@@ -64,23 +64,23 @@ Connect via an encoded database name `<db>__d_<branch>` to target a specific bra
 
 | Command | Description |
 |---------|-------------|
-| [`doltCommit`](docs/COMMANDS.md#doltcommit) | Commit the current working set with a message and author |
-| [`doltBranch`](docs/COMMANDS.md#doltbranch) | Create or delete a branch |
-| [`doltMerge`](docs/COMMANDS.md#doltmerge) | Merge a source branch into the current branch; supports abort/continue |
-| [`doltCherryPick`](docs/COMMANDS.md#doltcherrypick) | Apply one commit's diff onto the current branch; supports abort/continue |
-| [`doltRebase`](docs/COMMANDS.md#doltrebase) | Reapply branch commits onto another branch tip, rewriting history |
-| [`doltLog`](docs/COMMANDS.md#doltlog) | Return commit history for the current branch |
-| [`doltStatus`](docs/COMMANDS.md#doltstatus) | Show uncommitted changes on the current branch |
-| [`doltDiff`](docs/COMMANDS.md#doltdiff) | Document-level diff between two states |
-| [`doltReset`](docs/COMMANDS.md#doltreset) | Move branch HEAD to a target commit (soft or hard) |
-| [`doltRevert`](docs/COMMANDS.md#doltrevert) | Revert one or more commits, creating a new inverse commit |
-| [`doltCurrentBranch`](docs/COMMANDS.md#doltcurrentbranch) | Return the current branch name for this connection |
-| [`doltConflicts`](docs/COMMANDS.md#doltconflicts) | List or inspect conflicts from an in-progress merge/cherry-pick/rebase |
-| [`doltResolveConflict`](docs/COMMANDS.md#doltresolveconflict) | Resolve a single document conflict (ours / theirs / custom) |
+| [`doltCommit`](Commands#doltcommit) | Commit the current working set with a message and author |
+| [`doltBranch`](Commands#doltbranch) | Create or delete a branch |
+| [`doltMerge`](Commands#doltmerge) | Merge a source branch into the current branch; supports abort/continue |
+| [`doltCherryPick`](Commands#doltcherrypick) | Apply one commit's diff onto the current branch; supports abort/continue |
+| [`doltRebase`](Commands#doltrebase) | Reapply branch commits onto another branch tip, rewriting history |
+| [`doltLog`](Commands#doltlog) | Return commit history for the current branch |
+| [`doltStatus`](Commands#doltstatus) | Show uncommitted changes on the current branch |
+| [`doltDiff`](Commands#doltdiff) | Document-level diff between two states |
+| [`doltReset`](Commands#doltreset) | Move branch HEAD to a target commit (soft or hard) |
+| [`doltRevert`](Commands#doltrevert) | Revert one or more commits, creating a new inverse commit |
+| [`doltCurrentBranch`](Commands#doltcurrentbranch) | Return the current branch name for this connection |
+| [`doltConflicts`](Commands#doltconflicts) | List or inspect conflicts from an in-progress merge/cherry-pick/rebase |
+| [`doltResolveConflict`](Commands#doltresolveconflict) | Resolve a single document conflict (ours / theirs / custom) |
 
 All commands have a `dumbo*` alias (e.g. `dumboCommit`, `dumboMerge`) for environments that filter unknown MongoDB commands.
 
-Full command reference: [docs/COMMANDS.md](docs/COMMANDS.md)
+Full command reference: [Commands](Commands)
 
 ## Build & Run
 
@@ -148,3 +148,4 @@ docs/
   verify/             Manual + automated verification guides
 .github/workflows/    CI: go test, bats
 ```
+
