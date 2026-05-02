@@ -41,7 +41,6 @@ DumboDB's version control features are exposed via a set of custom commands (e.g
 | [`dumboDiff`](Commands#doltdiff) | Document-level diff between two states |
 | [`dumboReset`](Commands#doltreset) | Move branch HEAD to a target commit (soft or hard) |
 | [`dumboRevert`](Commands#doltrevert) | Revert one or more commits, creating a new inverse commit |
-| [`dumboCurrentBranch`](Commands#doltcurrentbranch) | Return the current branch name for this connection |
 | [`dumboConflicts`](Commands#doltconflicts) | List or inspect conflicts from an in-progress merge/cherry-pick/rebase |
 | [`dumboResolveConflict`](Commands#doltresolveconflict) | Resolve a single document conflict (ours / theirs / custom) |
 | [`dumboTag`](Commands#dumbotag) | Create, list, or delete tags at specific commits |
