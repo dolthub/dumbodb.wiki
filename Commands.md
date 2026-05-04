@@ -991,7 +991,6 @@ Create, list, or delete tags at specific commits. Tags are stored using Dolt's `
 
 **Alias:** `doltTag`
 
-> **Note:** `dumboTag` is an admin command  -- use `db.adminCommand()`.
 
 ### Parameters
 
@@ -1001,8 +1000,7 @@ Create, list, or delete tags at specific commits. Tags are stored using Dolt's `
 | `hash` | string | no | current branch HEAD | Rootish (commit hash, branch, tag, or ancestor expression) to tag |
 | `delete` | bool | no | `false` | Set to `true` to delete the named tag |
 | `message` | string | no | `""` | Tag description |
-| `author` | string | no | `"dumbodb"` | Tagger name |
-| `email` | string | no | `"dumbodb@dumbodb"` | Tagger email |
+| `author` | string | no | `"dumbodb <dumbodb@dumbodb>"` | Tagger identity "Name <email>" |
 
 ### Response fields
 
@@ -1011,8 +1009,7 @@ Create, list, or delete tags at specific commits. Tags are stored using Dolt's `
 | `tags` | array | List of tag objects (always returned) |
 | `tags[].name` | string | Tag name |
 | `tags[].commitId` | string | Commit hash the tag points to |
-| `tags[].tagger` | string | Author name |
-| `tags[].email` | string | Author email |
+| `tags[].author` | string | Tagger identity "Name <email>" |
 | `tags[].message` | string | Tag description |
 | `tags[].timestamp` | Date | Creation time |
 | `ok` | number | `1` on success |
@@ -1022,20 +1019,20 @@ Create, list, or delete tags at specific commits. Tags are stored using Dolt's `
 **List all tags:**
 
 ```js
-db.adminCommand({ dumboTag: 1 })
+db.runCommand({ dumboTag: 1 })
 // { tags: [ { name: "v1.0", commitId: "abc123...", ... } ], ok: 1 }
 ```
 
 **Create a tag at the current branch HEAD:**
 
 ```js
-db.adminCommand({ dumboTag: 1, name: "v1.0" })
+db.runCommand({ dumboTag: 1, name: "v1.0" })
 ```
 
 **Create a tag at a specific commit with metadata:**
 
 ```js
-db.adminCommand({
+db.runCommand({
   dumboTag: 1,
   name: "v2.0",
   hash: "na7kfra98h45fr2u5qtr30o2ggm7vh61",
@@ -1048,11 +1045,11 @@ db.adminCommand({
 **Tag a relative ancestor:**
 
 ```js
-db.adminCommand({ dumboTag: 1, name: "before-refactor", hash: "main~3" })
+db.runCommand({ dumboTag: 1, name: "before-refactor", hash: "main~3" })
 ```
 
 **Delete a tag:**
 
 ```js
-db.adminCommand({ dumboTag: 1, name: "v1.0", delete: true })
+db.runCommand({ dumboTag: 1, name: "v1.0", delete: true })
 ```
