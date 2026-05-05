@@ -47,7 +47,7 @@ DumboDB's version control features are exposed via a set of custom commands (e.g
 
 All commands have a `dolt*` alias (e.g. `doltCommit`, `doltMerge`). Use whichever prefix you prefer!
 
-Full command reference: [Commands](Commands)
+Full command reference: [Command Reference](Commands)
 
 ## Install, Run, Connect
 
@@ -237,7 +237,7 @@ db.runCommand({ dumboMerge: 1, merge_in: "feature"})
   ok: 1
 }
 ```
-There are also legitimate merges which join two commit histories, complete with conflict detection and resolution. Look at the [Commands Reference](Commands) for more details and examples.
+There are also legitimate merges which join two commit histories, complete with conflict detection and resolution. Look at the [Command Reference](Commands) for more details and examples.
 
 
 ## Acknowledgements
