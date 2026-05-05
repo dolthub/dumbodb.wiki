@@ -119,6 +119,8 @@ The last command creates a new commit with the two inserted documents, and outpu
   message: 'baseline',
   author: 'alice <alice@acme.com>',
   timestamp: ISODate('2026-04-28T23:12:23.621Z'),
+  committer: 'alice <alice@acme.com>',
+  committerTimestamp: ISODate('2026-04-28T23:12:23.621Z'),
   ok: 1
 }
 ```
@@ -142,6 +144,8 @@ Will output the summary of your changes. Specifically, it shows that in the 'ite
 ```json
 {
   branch: 'main',
+  dirty: true,
+  readonly: false,
   collections: [
     {
       name: 'items',
@@ -243,7 +247,7 @@ There are also legitimate merges which join two commit histories, complete with 
 
 DumboDB is built on two open-source projects:
 
-- **[FerretDB](https://github.com/FerretDB/FerretDB)**  -- The wire protocol, connection handling, type system, and handler packages were adapted from FerretDB v1.24.2 (Apache 2.0). See [ACKNOWLEDGEMENTS](ACKNOWLEDGEMENTS) for details.
+- **[FerretDB](https://github.com/FerretDB/FerretDB)**  -- The wire protocol, connection handling, type system, and handler packages were adapted from FerretDB v1.24.2 (Apache 2.0). See [ACKNOWLEDGEMENTS](https://github.com/dolthub/dumbodb/blob/main/ACKNOWLEDGEMENTS) for details.
 - **[Dolt](https://github.com/dolthub/dolt)**  -- The version-controlled storage engine powering every commit, branch, and merge.
 
 ## Roadmap
