@@ -31,18 +31,18 @@ DumboDB's version control features are exposed via a set of custom commands (e.g
 
 | Command | Description |
 |---------|-------------|
-| [`dumboCommit`](Commands#doltcommit) | Commit the current working set with a message and author |
-| [`dumboBranch`](Commands#doltbranch) | Create or delete a branch |
-| [`dumboMerge`](Commands#doltmerge) | Merge a source branch into the current branch |
-| [`dumboCherryPick`](Commands#doltcherrypick) | Apply one commit's diff onto the current branch |
-| [`dumboRebase`](Commands#doltrebase) | Reapply branch commits onto another branch tip, rewriting history |
-| [`dumboLog`](Commands#doltlog) | Return commit history for the current branch |
-| [`dumboStatus`](Commands#doltstatus) | Show summary of uncommitted changes on the current branch |
-| [`dumboDiff`](Commands#doltdiff) | Document-level diff between two states |
-| [`dumboReset`](Commands#doltreset) | Move branch HEAD to a target commit (soft or hard) |
-| [`dumboRevert`](Commands#doltrevert) | Revert one or more commits, creating a new inverse commit |
-| [`dumboConflicts`](Commands#doltconflicts) | List or inspect conflicts from an in-progress merge/cherry-pick/rebase |
-| [`dumboResolveConflict`](Commands#doltresolveconflict) | Resolve a single document conflict (ours / theirs / custom) |
+| [`dumboCommit`](Commands#dumbocommit) | Commit the current working set with a message and author |
+| [`dumboBranch`](Commands#dumbobranch) | Create or delete a branch |
+| [`dumboMerge`](Commands#dumbomerge) | Merge a source branch into the current branch |
+| [`dumboCherryPick`](Commands#dumbocherrypick) | Apply one commit's diff onto the current branch |
+| [`dumboRebase`](Commands#dumborebase) | Reapply branch commits onto another branch tip, rewriting history |
+| [`dumboLog`](Commands#dumbolog) | Return commit history for the current branch |
+| [`dumboStatus`](Commands#dumbostatus) | Show summary of uncommitted changes on the current branch |
+| [`dumboDiff`](Commands#dumbodiff) | Document-level diff between two states |
+| [`dumboReset`](Commands#dumboreset) | Move branch HEAD to a target commit (soft or hard) |
+| [`dumboRevert`](Commands#dumborevert) | Revert one or more commits, creating a new inverse commit |
+| [`dumboConflicts`](Commands#dumboconflicts) | List or inspect conflicts from an in-progress merge/cherry-pick/rebase |
+| [`dumboResolveConflict`](Commands#dumboresolveconflict) | Resolve a single document conflict (ours / theirs / custom) |
 | [`dumboTag`](Commands#dumbotag) | Create, list, or delete tags at specific commits |
 
 All commands have a `dolt*` alias (e.g. `doltCommit`, `doltMerge`). Use whichever prefix you prefer!
