@@ -5,6 +5,7 @@
 ### Commands
 - [[dumboCommit|Commands#dumbocommit]]
 - [[dumboBranch|Commands#dumbobranch]]
+- [[dumboBranchStatus|Commands#dumbobranchstatus]]
 - [[dumboMerge|Commands#dumbomerge]]
 - [[dumboCherryPick|Commands#dumbocherrypick]]
 - [[dumboRebase|Commands#dumborebase]]
@@ -16,3 +17,4 @@
 - [[dumboConflicts|Commands#dumboconflicts]]
 - [[dumboResolveConflict|Commands#dumboresolveconflict]]
 - [[dumboTag|Commands#dumbotag]]
+- [[dumboGC|Commands#dumbogc]]

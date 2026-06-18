@@ -32,6 +32,7 @@ DumboDB's version control features are exposed via a set of custom commands (e.g
 |---------|-------------|
 | [`dumboCommit`](Commands#dumbocommit) | Commit the current working set with a message and author |
 | [`dumboBranch`](Commands#dumbobranch) | Create or delete a branch |
+| [`dumboBranchStatus`](Commands#dumbobranchstatus) | Report how many commits each target refspec is ahead and behind a base refspec |
 | [`dumboMerge`](Commands#dumbomerge) | Merge a source branch into the current branch |
 | [`dumboCherryPick`](Commands#dumbocherrypick) | Apply one commit's diff onto the current branch |
 | [`dumboRebase`](Commands#dumborebase) | Reapply branch commits onto another branch tip, rewriting history |
