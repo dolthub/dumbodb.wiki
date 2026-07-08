@@ -18,3 +18,4 @@
 - [[dumboResolveConflict|Commands#dumboresolveconflict]]
 - [[dumboTag|Commands#dumbotag]]
 - [[dumboGC|Commands#dumbogc]]
+- [[dumboUndrop|Commands#dumboundrop]]
