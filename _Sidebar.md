@@ -19,3 +19,8 @@
 - [[dumboTag|Commands#dumbotag]]
 - [[dumboGC|Commands#dumbogc]]
 - [[dumboUndrop|Commands#dumboundrop]]
+- [[dumboRemote|Commands#dumboremote]]
+- [[dumboClone|Commands#dumboclone]]
+- [[dumboPush|Commands#dumbopush]]
+- [[dumboFetch|Commands#dumbofetch]]
+- [[dumboPull|Commands#dumbopull]]
