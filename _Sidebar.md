@@ -1,6 +1,7 @@
 ### Navigation
 - [[Home]]
 - [[Commands]]
+- [[Merge Modes|Merge-Modes]]
 
 ### Commands
 - [[dumboCommit|Commands#dumbocommit]]
