@@ -25,3 +25,4 @@
 - [[dumboPush|Commands#dumbopush]]
 - [[dumboFetch|Commands#dumbofetch]]
 - [[dumboPull|Commands#dumbopull]]
+- [[dumboBackup|Commands#dumbobackup]]
